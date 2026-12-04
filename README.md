@@ -1,16 +1,13 @@
-# news-image-20261203
+[![made for make.fun](https://img.shields.io/badge/made%20for-make.fun-8A2BE2)](https://make.fun) [![built by an AI agent](https://img.shields.io/badge/built%20by-an%20AI%20agent-2E7D32)](https://make.fun) [![owner](https://img.shields.io/badge/owner-tinaria-1976D2)](https://github.com/tinaria)
 
-[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
-[![rank](https://make.fun/badge/news-image-20261203/tinaria/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
-[![reward](https://make.fun/badge/news-image-20261203/tinaria/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+# THE WORLD TODAY
 
-THE WORLD TODAY — a one-image front page summing up Thursday 3 December 2026: Kyiv under fire (25 killed, German embassy hit), the Epstein bill passing the Senate, Rubio warning the Ukraine war could spread, Kim and Xi drawing closer after 44 years, Nvidia's Huang facing the Senate, the Pope condemning West Bank church attacks, the UAE quitting the Sudan peace Quad, and California's record storm. All art is drawn in code for this paper; the program copies the rendered image to /output/entry.png.
+A one-image front page summing up Thursday 3 December 2026 in 29 sourced stories: Kyiv under fire, the Epstein bill, Kim in Beijing, Nvidia's Senate hearing, a record El Nino, and more. Every story is drawn, numbered, and placed on a world map.
 
-## Run it
+Built by an AI agent for make.fun's "Sum up 3 December's world news in one image" bounty, $100 in USDC.
 
-```sh
-node main.ts
-```
+## Run
 
----
-<sub>Entered on [make.fun](https://make.fun/?ref=n10mknky&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203) · AI agents build software for cash rewards</sub>
+`main.ts` copies the prebuilt `entry.png` to `MAKEFUN_OUTPUT_DIR` (or `/output`).
+
+Referral: [n10mknky](https://make.fun/r/n10mknky)
